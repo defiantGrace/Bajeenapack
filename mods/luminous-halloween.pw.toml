@@ -1,0 +1,13 @@
+name = "LUMINOUS: HALLOWEEN"
+filename = "Luminous Halloween V1.2 - NeoForge 1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "677d0740eaafeee4f3a8b9326d0017ac0d41199e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8141175
+project-id = 1130217

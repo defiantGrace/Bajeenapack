@@ -1,0 +1,13 @@
+name = "Mediumcore Gamemode"
+filename = "mediumcore-2.0.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aJ0qT0rd/versions/7ph8tO3g/mediumcore-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "89431ddf3de72860718fadbf79433e9ff6455262cd4eaf5246e1685cc9a228c5895402e8b17bc4565b326784903f170ade03295b75313104d195714c45f1cacf"
+
+[update]
+[update.modrinth]
+mod-id = "aJ0qT0rd"
+version = "7ph8tO3g"

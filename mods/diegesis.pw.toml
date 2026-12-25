@@ -1,0 +1,13 @@
+name = "Diegesis"
+filename = "diegesis-neoforge-1.21.1-1.0.0-beta.29.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c90710cc7ca968c70b3f00a714a1e0e9a778a760"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10540959
+project-id = 1790227

@@ -1,0 +1,13 @@
+name = "Bajeenacraft"
+author = "Grace, Erin, Elle"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b7da536855da642cc3382abeaccad2a68b7ac473327a3a07d273b20a696ca3ea"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

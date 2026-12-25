@@ -1,0 +1,13 @@
+name = "Paradise"
+filename = "paradise-neoforge-1.21.1-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5JZNzWag/versions/jxPJOZeU/paradise-neoforge-1.21.1-2.1.jar"
+hash-format = "sha512"
+hash = "7bc5aa786a177049b033f66b45fec6f2dd46d6a8f66e0c37c9180dfb27de6153adadfc9cb35a6639d2434bcd7b5f53a179c3febc12fa36bcb89ae4e91226c69a"
+
+[update]
+[update.modrinth]
+mod-id = "5JZNzWag"
+version = "jxPJOZeU"

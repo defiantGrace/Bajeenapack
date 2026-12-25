@@ -1,0 +1,13 @@
+name = "Hands-On Vanilla"
+filename = "handson_vanilla-neoforge-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b90f92e5c48d3b1c446bfd81d1b72d1facdc59fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10542448
+project-id = 1809623

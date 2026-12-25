@@ -1,0 +1,13 @@
+name = "Overgeared"
+filename = "overgeared-neoforge-1.21.1-1.7.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a343dcc8043702f74ba0f993f48b9dc613587129"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10437022
+project-id = 1277786

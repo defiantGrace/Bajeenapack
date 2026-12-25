@@ -1,0 +1,13 @@
+name = "Veil Lib"
+filename = "veil-neoforge-1.21.1-4.6.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6c09e5141a9b2a3a089b94eef6770dd35852c717"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10556889
+project-id = 1517006

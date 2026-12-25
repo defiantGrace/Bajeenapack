@@ -1,0 +1,13 @@
+name = "Create: Pipes'n physics"
+filename = "pipesnphysics-3.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CuAT8bVS/versions/hE9i66B9/pipesnphysics-3.4.0.jar"
+hash-format = "sha512"
+hash = "be1384af8bdd9d016a5bd408a15c9a9a27068911d04fda0c18c452fc629f47d407b44872356bd4852e82aaeb858c93c9bee79c2f946d8a2c6e3fd5bea68bc8b2"
+
+[update]
+[update.modrinth]
+mod-id = "CuAT8bVS"
+version = "hE9i66B9"

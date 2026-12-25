@@ -1,0 +1,13 @@
+name = "Overgeared x RPG Series"
+filename = "overgeared_rpg_series-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0f8d8e451da01ec4e083d29cd371cd94375ee952"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8841765
+project-id = 1688050

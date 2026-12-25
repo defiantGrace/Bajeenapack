@@ -1,0 +1,13 @@
+name = "Balanced Epic Fight"
+filename = "bef-21.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "203c011c3287139623c48cf05f7a63fcfe8f0321"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9355574
+project-id = 1691178

@@ -1,0 +1,13 @@
+name = "Satisfying Buttons"
+filename = "satisfying_buttons-2.0.0+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zf8HMFM5/versions/O49ffNlV/satisfying_buttons-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "e154fcec90e396a7e75c0711d2d53eaa6781045cd64da09dc7921dd8ee6ee7cceb6f327716393609b4d191d3021d1c0d9d9dea6653ce0b6aab5f905a97dd68e2"
+
+[update]
+[update.modrinth]
+mod-id = "Zf8HMFM5"
+version = "O49ffNlV"

@@ -1,0 +1,13 @@
+name = "Cataclysmic Arsenal - Epic Fight"
+filename = "CataclysmicArsenal-0.6.1.3+1.21.1[NeoForge].jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "69fafb97dc271000db7c7bf8b60748544d181c1b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8487611
+project-id = 1282968

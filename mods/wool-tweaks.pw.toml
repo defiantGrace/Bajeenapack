@@ -1,0 +1,13 @@
+name = "Wool Tweaks"
+filename = "wooltweaks-1.21.1-4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a6e52ae8f7f759769afdc548e5aa736251325562"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10500032
+project-id = 414111

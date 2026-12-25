@@ -1,0 +1,13 @@
+name = "Create: Filters Anywhere"
+filename = "createfiltersanywhere-1.21.1-2.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6f604882cd518a543a0024d40aeb73d82c1496b1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9578024
+project-id = 1212722

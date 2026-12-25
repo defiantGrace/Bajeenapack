@@ -1,0 +1,13 @@
+name = "Iron's Arms 'n Artifice : Spellbullet"
+filename = "irons_spell_bullet-1.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "66db50ba9f46dc5dec723a9a63cdaff226929747"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10269764
+project-id = 1782099

@@ -1,0 +1,13 @@
+name = "Countered's Settlement Roads"
+filename = "Settlement Roads v3.1.0-beta.1-1.21.1-neoforge.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/rrAGfOzL/versions/3lqkekM5/Settlement%20Roads%20v3.1.0-beta.1-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "16f733e2e3b18c07d045ff23337f309dedb14e5661c68e068e7078c482dcdbb4c6f401053623914ba5caf9dc17be65240246ca989861dd5c34d093fe86cf14be"
+
+[update]
+[update.modrinth]
+mod-id = "rrAGfOzL"
+version = "3lqkekM5"

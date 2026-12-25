@@ -1,0 +1,13 @@
+name = "Create:LazyTick"
+filename = "CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10085140
+project-id = 1409401

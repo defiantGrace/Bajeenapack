@@ -1,0 +1,13 @@
+name = "Ember's Atlas"
+filename = "embersatlas-neoforge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dssQIXdp/versions/DxyRgM6U/embersatlas-neoforge-1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "581c6f59bb7b56451f56b7994e8b3f475068b63448ed704db1e7e8bcb2994cf13b6b3d5f22d8e39a93cab509341be9d4cf3186169ab2029723b8fd6f371f08ef"
+
+[update]
+[update.modrinth]
+mod-id = "dssQIXdp"
+version = "DxyRgM6U"

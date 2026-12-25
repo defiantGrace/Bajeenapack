@@ -1,0 +1,13 @@
+name = "Hands-On Let's Do"
+filename = "handson_letsdo-neoforge-1.21.1-1.3.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "03e39ee0bc95692136da720990ba06ea25bbee59"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10542464
+project-id = 1827173

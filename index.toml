@@ -764,6 +764,11 @@ hash = "3c49abb807e720c647591d5608a00a2349e3b4522736cb094b36c0229781d1f1"
 metafile = true
 
 [[files]]
+file = "mods/littletiles.pw.toml"
+hash = "4d0b0cf25a90b107193561040e06f7247828fbefa11e507d95e40feb1adf84a3"
+metafile = true
+
+[[files]]
 file = "mods/living-wind.pw.toml"
 hash = "96ec44314b4470b646227c193cf38536b2b4e710130720dc420fc31df16a5b52"
 metafile = true

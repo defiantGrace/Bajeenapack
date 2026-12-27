@@ -1,0 +1,13 @@
+name = "Epic Fight"
+filename = "epic-fight-21.18.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/1iMaJrgO/epic-fight-21.18.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "e6da10522b969c71958614869a47db5852f42b08c3bad51288ff14773cc538eadd934657a08f6ccce4a534888ed7f094438d48a1d4e8836491d758be3fea7ed5"
+
+[update]
+[update.modrinth]
+mod-id = "vu3NZ5Ma"
+version = "1iMaJrgO"

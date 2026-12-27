@@ -1390,11 +1390,6 @@ hash = "64faee9ca0fb7655cf90fde3e5abc93f38f43faf4fb3c6dd328ca90ce764c247"
 metafile = true
 
 [[files]]
-file = "mods/simply-swords-epicfied-reforged.pw.toml"
-hash = "116dd2010e39cd3261d7c0fe5b1777e0b3c87bb534c49659ec7ccfa70f53cda0"
-metafile = true
-
-[[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "e963d7f0df4c955e8a96cd9fe716257dd7d6d5ca20a29d52c16fba9ead943f5b"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Epic Fight - Particles On The Blades"
+filename = "ParticlesOnTheBlades-2.3.1+1.21.1[NeoForge].jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7ceb791dc69031c042688d3b95ff30ea7834470e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8510461
+project-id = 1209105

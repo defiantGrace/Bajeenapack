@@ -1,0 +1,13 @@
+name = "Bee Buddies"
+filename = "beebuddy-2.3.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9LrD18LI/versions/qhj5i3jf/beebuddy-2.3.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "8a5213c5c1180ad089d14e744910aedb819e1bdb332c2e63acd6184cfdf6ba3bcd3cfdb2243e1f882ec9774d78efdbb376769b29134a496e6984e57431edb027"
+
+[update]
+[update.modrinth]
+mod-id = "9LrD18LI"
+version = "qhj5i3jf"

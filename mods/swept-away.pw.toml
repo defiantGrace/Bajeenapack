@@ -1,0 +1,13 @@
+name = "Swept Away"
+filename = "sweptaway-2.0.1-neoforge.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/rRstwTZl/versions/5cGkhkRw/sweptaway-2.0.1-neoforge.jar"
+hash-format = "sha512"
+hash = "3098cd60935ac8d35358524bb7305f3ba5d6c80884f04735ffb13996791fe8223fc2022d029698e47385cb0c6f56a5289e3a39547234027d33fb7f09207f61ec"
+
+[update]
+[update.modrinth]
+mod-id = "rRstwTZl"
+version = "5cGkhkRw"

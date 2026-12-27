@@ -1,0 +1,13 @@
+name = "Offgrid"
+filename = "offgrid-neoforge-2.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vvgTqF0n/versions/NGs1VtJL/offgrid-neoforge-2.0.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e98f96b1d13bbba528f4a4d86a2f1e0ee6043ef8d683f61b7d2f3446eba23e5d472673bca2d6f64ff17f80a6a0cd08a401ff54d71810b4f7573fba60e097b2ba"
+
+[update]
+[update.modrinth]
+mod-id = "vvgTqF0n"
+version = "NGs1VtJL"

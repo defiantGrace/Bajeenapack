@@ -1,0 +1,13 @@
+name = "Create Buddycards"
+filename = "createbuddycards-1.21.1-2.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/58ve0ztE/versions/E0LOl5AQ/createbuddycards-1.21.1-2.0.4.jar"
+hash-format = "sha512"
+hash = "b65ba8aca81fbc992b160c09f33252232d5e9d2435c42c297e2ef69199f67f2d079dbee2ba2a58bafa8cc461591c7dc8b3f1eecd8e1025d0dcee636fc9fd6555"
+
+[update]
+[update.modrinth]
+mod-id = "58ve0ztE"
+version = "E0LOl5AQ"

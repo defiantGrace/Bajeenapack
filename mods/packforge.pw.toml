@@ -1,0 +1,13 @@
+name = "PackForge - Optimized Resource Pack Loading Time"
+filename = "packforge-neoforge-1.4.3-beta.1-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NimDX7iQ/versions/LzKbTNNq/packforge-neoforge-1.4.3-beta.1-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "59126ff6642b3ee0f0f88955e9df9648de814feda03206eff16a62132f8dc5677566f8009fa0a4401723aae24ca0f883c76bbb409e4f895658a7732362212767"
+
+[update]
+[update.modrinth]
+mod-id = "NimDX7iQ"
+version = "LzKbTNNq"

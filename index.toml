@@ -1,16 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "BajeenaCraft.txt"
-hash = "6822ee36b7d26aaed657d7404e81b04b0d91f4038583fc136c6df99285dce92a"
-
-[[files]]
 file = "README.md"
 hash = "46380fc912dd25955f58a3e525a7c2ceb7b23fa127ba45a2d5ba488fcced8999"
-
-[[files]]
-file = "buildpack.sh"
-hash = "2efa125c58e13d8bc36ed690d54fb85e678140f12595891c825aed43161e8618"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -185,11 +177,6 @@ metafile = true
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
-metafile = true
-
-[[files]]
-file = "mods/cataclysmic-arsenal-epic-fight.pw.toml"
-hash = "66ea8bd6edd8e7be255558050d6ce1a2cefc19a2d8b5e96665bf09be5dedc333"
 metafile = true
 
 [[files]]
@@ -639,7 +626,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "28d0a8aebb1bf7be8b1acef07b9809e1e200f32d85164895990028857a30f18f"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -715,6 +702,11 @@ metafile = true
 [[files]]
 file = "mods/fast-leaf-decay.pw.toml"
 hash = "e5c471aaab9047178ad25e91d28240fefd7b6e48d52af4274bc53239eb1da8c6"
+metafile = true
+
+[[files]]
+file = "mods/fauna-engine.pw.toml"
+hash = "16e4b605b45af9b49142e9faea81859bc7ce4d3261351d8c97119faf28558911"
 metafile = true
 
 [[files]]
@@ -1529,7 +1521,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-pool-api.pw.toml"
-hash = "1e29968c1d8f6c6ff9de68ceb1f4a477fbf2ebd404ccf6ed59e8c9c2c4285d95"
+hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
 metafile = true
 
 [[files]]

@@ -1655,11 +1655,6 @@ hash = "861df11a57a8c81ba253e1a14953a2310f6d04ea7c3eb9fdfb3e29b02deccfaa"
 metafile = true
 
 [[files]]
-file = "mods/toxony.pw.toml"
-hash = "20ccf9cdd487f1816342fdc52ac2378194ca27aca6289508cccfe4b9e570deee"
-metafile = true
-
-[[files]]
 file = "mods/transmog.pw.toml"
 hash = "882158c17af560d7798e85bee9b34c4665e5b2497d677574b48ef8edecd82ade"
 metafile = true

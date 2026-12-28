@@ -545,11 +545,6 @@ hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
-file = "mods/dap-ur-homies.pw.toml"
-hash = "19ff928a1c92265070c2795f21f5d6ee91c8a25beb9e9fe220cee5479317ba5d"
-metafile = true
-
-[[files]]
 file = "mods/data-essence.pw.toml"
 hash = "4f303a872b0d742cb2e5801238938655e5dc65b2597a6293e7251a298b3a4774"
 metafile = true
@@ -1335,11 +1330,6 @@ hash = "4cd1d9e77c976dff1acfe1d5b457d9cbb510f9e4d725da0c2eb56c75a7216fa4"
 metafile = true
 
 [[files]]
-file = "mods/quark.pw.toml"
-hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
-metafile = true
-
-[[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
@@ -1595,11 +1585,6 @@ hash = "ffdd18310a3200e28849a0b99e948c955a411093d042c29670d81c9b265f8054"
 metafile = true
 
 [[files]]
-file = "mods/streams-reflowing.pw.toml"
-hash = "6ea09c4dd967152aa08d473a570b8bb069f458c5e064b0734fc64d7674730010"
-metafile = true
-
-[[files]]
 file = "mods/structure-pool-api.pw.toml"
 hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
 metafile = true
@@ -1632,15 +1617,6 @@ metafile = true
 [[files]]
 file = "mods/swinging-lanterns.pw.toml"
 hash = "c7c008da56c36dfb2e906d3235781900cd30671c88e95ba2205b522cc61872e7"
-metafile = true
-
-[[files]]
-file = "mods/tailoredtools-0.1.16.jar"
-hash = "b8910d6011de1df9850d9a230f6227f4c4e54539dd090cc0db89423206da3690"
-
-[[files]]
-file = "mods/tailoredtools.pw.toml"
-hash = "6f59297078f54cad4f27c671666a0cf83b8819bfe353954487e4cb24388ab533"
 metafile = true
 
 [[files]]
@@ -1756,9 +1732,4 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
-metafile = true
-
-[[files]]
-file = "mods/zeta.pw.toml"
-hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true

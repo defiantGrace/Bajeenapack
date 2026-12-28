@@ -1,9 +1,0 @@
-name = "Tailored Tools"
-filename = "tailoredtools-0.1.16.jar"
-side = "both"
-
-[download]
-url = "https://www.example.com"
-hash-format = "sha256"
-hash = "b8910d6011de1df9850d9a230f6227f4c4e54539dd090cc0db89423206da3690"
-

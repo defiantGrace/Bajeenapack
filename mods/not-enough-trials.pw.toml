@@ -1,0 +1,13 @@
+name = "Not Enough Trials"
+filename = "NotEnoughTrials-1.21-v7.0-FabricForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1W5PhsYU/versions/mzhcBdx0/NotEnoughTrials-1.21-v7.0-FabricForge.jar"
+hash-format = "sha512"
+hash = "dad1d9f24f5320103643f13111a8f9e368772fff1c3bc2f38b2ea9f1b099b99b6d7007713ba9c75d4d80b69032b420e668da54b1887a2f9dd57d6457fae0ad7a"
+
+[update]
+[update.modrinth]
+mod-id = "1W5PhsYU"
+version = "mzhcBdx0"

@@ -1,0 +1,13 @@
+name = "Spawn Animations Compats"
+filename = "spawn-animations-compats-19.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ofDka6PS/versions/VpaMBJxr/spawn-animations-compats-19.0.jar"
+hash-format = "sha512"
+hash = "729e6ba45a6ca764d6957cf3434fc8a5d8bf36c7573161e424c1556e1de67a4572fa3d68e9728c34203cb18365e4fff2fe1f48dc0b0a87e5a101d615a2ef0768"
+
+[update]
+[update.modrinth]
+mod-id = "ofDka6PS"
+version = "VpaMBJxr"

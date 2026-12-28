@@ -720,6 +720,11 @@ hash = "077b420b4edb1727f8d76227ef80143c37a519e0f55de2cd1a38e59bac6b167d"
 metafile = true
 
 [[files]]
+file = "mods/familiarslib.pw.toml"
+hash = "f59a5d28c796ad0f4e263d261710632954ca887cba5a892c3487c3480889ff5f"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
 metafile = true

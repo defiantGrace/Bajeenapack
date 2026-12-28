@@ -675,16 +675,6 @@ hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight-edp.pw.toml"
-hash = "f3a41bed57fc86f5606a85c7c1b0cbb6242ad4a654deb90d19626dc7b31a5004"
-metafile = true
-
-[[files]]
-file = "mods/epic-fight-indestructible-fork.pw.toml"
-hash = "8e0a39dbd675958c9b933522a07097cbcb1a65b7c07bf830e0c13faa79c783c2"
-metafile = true
-
-[[files]]
 file = "mods/epic-fight-mod.pw.toml"
 hash = "bf2ab7e63da843cb0d7f80fa6ed4526cc4c76c1a094fc63228ee5b2098be8465"
 metafile = true
@@ -700,8 +690,8 @@ hash = "0f75c9d1d9cde61a1a4055f548da171e6cdddaa96f2d7f5b749acdb302ab1266"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight-weapons-of-miracles-expansion-wom-plus.pw.toml"
-hash = "e1c3322d2514fad681d17715b4e9d528a860567475e08ef52e701edb2ee6b862"
+file = "mods/epic-fight-weapons-compat.pw.toml"
+hash = "8541f971b48c7aab5e5fcf5ce59bf5c77eb5f90c8df6f522d782330ce6b5cd7a"
 metafile = true
 
 [[files]]
@@ -966,7 +956,7 @@ metafile = true
 
 [[files]]
 file = "mods/jump-over-fences.pw.toml"
-hash = "3ee389e5b994aa1423e36140804840a6fe419dffd4798111c0624c2afebd95ab"
+hash = "e3c802556e3f8a52ac984bd08837442828f0af4756e2cf883e88da6f20452bc2"
 metafile = true
 
 [[files]]
@@ -1186,7 +1176,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-animal-tempt-delay.pw.toml"
-hash = "a0ae26c69c7ef7051c6dc01e331794899443a9ce9a62532e2d1c403523138311"
+hash = "33af87c230015b6866daff4fb1304e9a5915fe7f29379e11ddaa19dd6b9f2745"
 metafile = true
 
 [[files]]
@@ -1436,7 +1426,7 @@ metafile = true
 
 [[files]]
 file = "mods/satisfying-buttons.pw.toml"
-hash = "5818f9ef3923e2aa0414a49dd80c315a766f04d205b41a3dac4dd143722909eb"
+hash = "25aee6cd7dfa05cccca39fa8529dc5e65e4a754eb3f53f076d7e38947f478b0f"
 metafile = true
 
 [[files]]
@@ -1477,11 +1467,6 @@ metafile = true
 [[files]]
 file = "mods/simply-light.pw.toml"
 hash = "64faee9ca0fb7655cf90fde3e5abc93f38f43faf4fb3c6dd328ca90ce764c247"
-metafile = true
-
-[[files]]
-file = "mods/simply-swords-epicfied-reforged.pw.toml"
-hash = "116dd2010e39cd3261d7c0fe5b1777e0b3c87bb534c49659ec7ccfa70f53cda0"
 metafile = true
 
 [[files]]
@@ -1541,12 +1526,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-veil-fix.pw.toml"
-hash = "53b80225b67567aa46aeb074e5cbacf996bbaaee4ca529e05fa9043162291af8"
+hash = "eae82ad63f522213cc9bbea937a0076477915674e4a1ac478ba22908dc8c73ac"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "7540f337533809e84f838a5cccfed12bfca5d7f2f1a8f13a87e407c6b968f2d3"
+hash = "b78cef9ff647d522afd2ded8a0fd0f5538a93c7b7f9ac3c6f2fea0c2380f219d"
 metafile = true
 
 [[files]]
@@ -1725,18 +1710,13 @@ hash = "04afb8a105efddc58f91df185ff416d76c88a259e71376e37d5c68453dcd991c"
 metafile = true
 
 [[files]]
-file = "mods/weapons-of-miracles-epicfight.pw.toml"
-hash = "f1d82688bde28d239670e066dd2486ea1b0111dd2561ed70d10a62e03deb7e73"
-metafile = true
-
-[[files]]
 file = "mods/weather-glass.pw.toml"
 hash = "9b1e23b3a6d4d63b6b69f6d6fb94f3ebf781bcf1941859ede908458ce7b00e35"
 metafile = true
 
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
-hash = "7e6948368276f2c49d5bccf52cbf80930d0daca75b4dfbc5530479f1d3f95cf8"
+hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
 metafile = true
 
 [[files]]

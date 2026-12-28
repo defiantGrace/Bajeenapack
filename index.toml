@@ -701,7 +701,7 @@ metafile = true
 
 [[files]]
 file = "mods/epicfightcurioscompat.pw.toml"
-hash = "eb6b8625628838c8f7ec21dc9ec39ef5032a25244f7d16d795a83f078f9bb315"
+hash = "a5245858760fb8f25fb6662ec59aae50fb9c9af49e8a3915ed0924dedd4edbd6"
 metafile = true
 
 [[files]]

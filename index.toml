@@ -131,7 +131,7 @@ metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "bb92193fc433c0521f5e086bba3550eb86cf1eb70a6e6042b8309136cb816659"
+hash = "ede2c09e1e2c896fe110c967e20dae4447576d57c87157d3f3175de1f1f82719"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "d983ad2dbac81cd4044e532cdb344397bb67bf021d315d8eec68b59f46eb4ec3"
+hash = "1037ac6a92d34495262aaae74054f8530cd953beaef6b36738ff19b3cca08c38"
 metafile = true
 
 [[files]]
@@ -296,7 +296,7 @@ metafile = true
 
 [[files]]
 file = "mods/countereds-settlement-roads.pw.toml"
-hash = "b82a561e8370e95ba234bb51bf3a8e79aced0bb774998d4e2cc2ca7acaca19cd"
+hash = "dc83812827f872353b210b8e321ca442e285d7eb24c4c6d8f9893c7f34fe0dda"
 metafile = true
 
 [[files]]
@@ -826,7 +826,7 @@ metafile = true
 
 [[files]]
 file = "mods/gazebos.pw.toml"
-hash = "443188ff5efd47f1c0b5042092648d7882250388f9c71296d6daf46bf8c9daf5"
+hash = "0bb3914b7acbcd3f25714ac0d0e2c1926cf990d00a628bfcc8d61379df3fb6d8"
 metafile = true
 
 [[files]]
@@ -1181,7 +1181,7 @@ metafile = true
 
 [[files]]
 file = "mods/netherportalfix.pw.toml"
-hash = "5dc059422613b5645cb00e32d3bfd53de428c4939113d11ce2c844cb54165da6"
+hash = "748bdcbc7788a77881979189827f1baf3f6ef5fdaeb58b00e51e043c2c0abe39"
 metafile = true
 
 [[files]]
@@ -1331,7 +1331,7 @@ metafile = true
 
 [[files]]
 file = "mods/pufferfishs-unofficial-additions.pw.toml"
-hash = "9709dcfcc794b61de4c467b30d68da3caaab27e6022cfb3348b4fcf9b9f4f0e8"
+hash = "3a37a1911cee7925936f8720012eb00bcf4fbae5771a0869e4ce61e405eac91b"
 metafile = true
 
 [[files]]
@@ -1406,7 +1406,7 @@ metafile = true
 
 [[files]]
 file = "mods/reworked-phantoms.pw.toml"
-hash = "0a8c004aef338d9f8550e93a2dc7156fbfdf717bf4c934134b85f5d0a4e46651"
+hash = "bc10603f4034579eeb6b5ee4138a0bc68743d3f2e6162889b26b47ebe0977316"
 metafile = true
 
 [[files]]
@@ -1446,7 +1446,7 @@ metafile = true
 
 [[files]]
 file = "mods/scaffolding-drops-nearby.pw.toml"
-hash = "bb2325563c61ba5b3ccb93345582256987c4206cfd8583043b8b0a50bbb46d8e"
+hash = "19020a49c71ff69ba16c394dc95374e00abd36a4a2cffe46f4456d22ae0dc05f"
 metafile = true
 
 [[files]]
@@ -1611,7 +1611,7 @@ metafile = true
 
 [[files]]
 file = "mods/stateobserver.pw.toml"
-hash = "322a7defbd55448f14fcf447fd4514156aa6c083fb095a3347aebdf04e10069b"
+hash = "ffdd18310a3200e28849a0b99e948c955a411093d042c29670d81c9b265f8054"
 metafile = true
 
 [[files]]
@@ -1636,7 +1636,7 @@ metafile = true
 
 [[files]]
 file = "mods/swept-away.pw.toml"
-hash = "2248432d634a4a9e77585e65cd321bec4ab67d2f84974b9d673ce711bb437651"
+hash = "2295e5d4db1ceabf084bcc6dc9aa2cf6b09be6980a9362a5f60976ff70b334b8"
 metafile = true
 
 [[files]]

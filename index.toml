@@ -880,6 +880,11 @@ hash = "8998964b685a9f920a771eb7d2516e8ec9b8d96293527d029bb5d0be0c9e67e4"
 metafile = true
 
 [[files]]
+file = "mods/immersive-ui.pw.toml"
+hash = "4a5e7ba2003a7c5df99905c4952c43e011f7b29a7fad9e20457a76a72e92fde2"
+metafile = true
+
+[[files]]
 file = "mods/industrial-hellscape.pw.toml"
 hash = "6e896c0e8cb7eef07be69d9286fc16bfe3bc63f1f424a7bf2686662bd5203446"
 metafile = true
@@ -890,8 +895,8 @@ hash = "871f39cd78fb73f0ce19cd1ae85f28fb592e35b4d161c537b0ef37183fc62950"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml"
-hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
+file = "mods/inventory-essentials.pw.toml"
+hash = "904d4d9bdabf6a6cbedab254debd43ccecc2986304fddfc26ff9031752ce1a39"
 metafile = true
 
 [[files]]
@@ -1007,11 +1012,6 @@ metafile = true
 [[files]]
 file = "mods/lendercataclysm.pw.toml"
 hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
-metafile = true
-
-[[files]]
-file = "mods/libipn.pw.toml"
-hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
 metafile = true
 
 [[files]]

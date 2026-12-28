@@ -685,11 +685,6 @@ hash = "230f4e1f3e75bc3930e88e3a533c5ad5592902df2ac71a306d474dc62ea5c6ae"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight-resurrection-fork.pw.toml"
-hash = "0f75c9d1d9cde61a1a4055f548da171e6cdddaa96f2d7f5b749acdb302ab1266"
-metafile = true
-
-[[files]]
 file = "mods/epic-fight-weapons-compat.pw.toml"
 hash = "8541f971b48c7aab5e5fcf5ce59bf5c77eb5f90c8df6f522d782330ce6b5cd7a"
 metafile = true

@@ -390,11 +390,6 @@ hash = "b5c54072a74594c4f045cd732305ec5443cb2d59fa9b9082ed21aec81e2633a6"
 metafile = true
 
 [[files]]
-file = "mods/create-infinite-railways.pw.toml"
-hash = "f82644ee36bea1e229da32fd94333fe5fb27b54c6a97c7acab89e603983c8a33"
-metafile = true
-
-[[files]]
 file = "mods/create-lazytick.pw.toml"
 hash = "e34a40cc109afb3d488bfaf361d8fc8263ae305fcb6ad4b6ff1a4479239f2e4c"
 metafile = true
@@ -1332,11 +1327,6 @@ metafile = true
 [[files]]
 file = "mods/qliphoth-awakening.pw.toml"
 hash = "4cd1d9e77c976dff1acfe1d5b457d9cbb510f9e4d725da0c2eb56c75a7216fa4"
-metafile = true
-
-[[files]]
-file = "mods/railways-untold.pw.toml"
-hash = "20373da466e479d52f625484a4db0a993a5fc240019f154b9c2735e91cd3d678"
 metafile = true
 
 [[files]]

@@ -10,6 +10,16 @@ hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
 
 [[files]]
+file = "mods/advancement-screenshot.pw.toml"
+hash = "ae4d9cacbff3ab43e46bb94e18f0de584e0d8dff1774b5b24501404e33bf38b7"
+metafile = true
+
+[[files]]
+file = "mods/aero_cam_sync.pw.toml"
+hash = "05d7fc1975485e44ed23c67f33d4f691523da2bacef29464f04433154929e6f8"
+metafile = true
+
+[[files]]
 file = "mods/aeronautical-diesel.pw.toml"
 hash = "74fc84d43bbf9a9e7450a03439eccf35a08d442079543d3f29ac5264e62a91c3"
 metafile = true
@@ -236,7 +246,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "dc2e094fcd4b3d6976143e9d48736a5bbaac4af679e4896e5622e1aba9145f60"
+hash = "6f3eff30e702ee9e35830f6cd050627d3e8128e8cca5ace0936f2d13fcdb6998"
 metafile = true
 
 [[files]]
@@ -295,8 +305,18 @@ hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "ab417e28f79ef53f06751c33b5534f200f1b07ec5e48c8ccd938362d57266f0b"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
 metafile = true
 
 [[files]]
@@ -467,6 +487,11 @@ metafile = true
 [[files]]
 file = "mods/create-teleporters.pw.toml"
 hash = "b27db5da7690090450706eadf1d9803e0f1f6447aaea1a647cc805479454e19a"
+metafile = true
+
+[[files]]
+file = "mods/create-transmission.pw.toml"
+hash = "663f6f9ee22b3f7ce9f84542842319249fb28ca5a5e26039575834f1ea602d68"
 metafile = true
 
 [[files]]
@@ -940,6 +965,11 @@ hash = "720e12b39f4689c6d05fd6bf4661b8e54f7b80f6316bf9db5f3c54f8faf58484"
 metafile = true
 
 [[files]]
+file = "mods/jump-over-fences.pw.toml"
+hash = "3ee389e5b994aa1423e36140804840a6fe419dffd4798111c0624c2afebd95ab"
+metafile = true
+
+[[files]]
 file = "mods/keybind-bundles.pw.toml"
 hash = "a3a79f7491ab7ee86eb740165bdde635abd7a4585b7bd45b8090a76250a8a9e5"
 metafile = true
@@ -1232,6 +1262,16 @@ metafile = true
 [[files]]
 file = "mods/personality.pw.toml"
 hash = "1fe435750e9ada72bd54b4d1124088e8e9f6401d7710b296b86e8030cf0098cb"
+metafile = true
+
+[[files]]
+file = "mods/petrolpark.pw.toml"
+hash = "810cdae131108d4365b10fa5cbbbc8c10486dcda28a7e0f9d1ac0441b118f7c4"
+metafile = true
+
+[[files]]
+file = "mods/petrols-parts.pw.toml"
+hash = "97ecac620b7fec18787204383a14f41605f526bb6847e166bfc8439febc49e15"
 metafile = true
 
 [[files]]

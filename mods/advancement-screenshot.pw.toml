@@ -1,0 +1,13 @@
+name = "Advancement Screenshot"
+filename = "advancementscreenshot-1.21.1-5.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lU8KbfG2/versions/mOu3romU/advancementscreenshot-1.21.1-5.4.jar"
+hash-format = "sha512"
+hash = "a7fdc17cda65684711b0c21324314664ca7b98c4d1260a936ced6a4a4e21dbbc22b6bda8f07a189a2f35058c5feb7226970a3ebb55b9706d865c6cc4473c4d44"
+
+[update]
+[update.modrinth]
+mod-id = "lU8KbfG2"
+version = "mOu3romU"

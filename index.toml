@@ -1630,6 +1630,11 @@ hash = "c7c008da56c36dfb2e906d3235781900cd30671c88e95ba2205b522cc61872e7"
 metafile = true
 
 [[files]]
+file = "mods/tailoredtools.pw.toml"
+hash = "1be8a42acb34767138dcee823ac2af0716697012e532fad753468df254069c83"
+metafile = true
+
+[[files]]
 file = "mods/terralith.pw.toml"
 hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
 metafile = true

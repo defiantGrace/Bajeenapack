@@ -1,0 +1,13 @@
+name = "Create Rancher"
+filename = "createrancher-1.21.1-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed143a59c34150ca27dd14a3651cdb53e766ddae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10534718
+project-id = 1773456

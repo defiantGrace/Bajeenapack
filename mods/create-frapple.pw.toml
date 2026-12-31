@@ -1,0 +1,13 @@
+name = "Create: Frapple"
+filename = "create_frapple-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dda0587bb77ad2003253a8dbb6be104181464de1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10379465
+project-id = 1872836

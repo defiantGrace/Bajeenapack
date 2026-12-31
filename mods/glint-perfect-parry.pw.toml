@@ -1,0 +1,13 @@
+name = "Glint: Perfect Parry"
+filename = "GlintPerfectParry-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2aaa762c9a2bba73e08979377f4a644f91b4017b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10699769
+project-id = 1915037

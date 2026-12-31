@@ -110,6 +110,11 @@ hash = "f8b26a1979dee8951a69968b278e90943093fd02a0d28d6cde386816142d4181"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
 file = "mods/attributes.pw.toml"
 hash = "acebd1b64e0dd1a2dbd112629cc6df124d11ea902a1bf9bfa7ee4a7f864428f2"
 metafile = true
@@ -207,6 +212,11 @@ metafile = true
 [[files]]
 file = "mods/chatanimation.pw.toml"
 hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
 
 [[files]]
@@ -390,6 +400,11 @@ hash = "b5c54072a74594c4f045cd732305ec5443cb2d59fa9b9082ed21aec81e2633a6"
 metafile = true
 
 [[files]]
+file = "mods/create-frapple.pw.toml"
+hash = "4789b6679737123c823ae08bf64b2485a6da778aa868599881b8d298a41e1420"
+metafile = true
+
+[[files]]
 file = "mods/create-lazytick.pw.toml"
 hash = "e34a40cc109afb3d488bfaf361d8fc8263ae305fcb6ad4b6ff1a4479239f2e4c"
 metafile = true
@@ -447,6 +462,11 @@ metafile = true
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
+metafile = true
+
+[[files]]
+file = "mods/create-rancher.pw.toml"
+hash = "e32c1201663e47025ec03a22fb4f0c571a917feca43685009b19ef9380610313"
 metafile = true
 
 [[files]]
@@ -812,6 +832,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
+file = "mods/glint-perfect-parry.pw.toml"
+hash = "47f18c2957f4e8491d88abb92fb98c6bfa4fc662a58892b339a139dd7d24adf8"
 metafile = true
 
 [[files]]

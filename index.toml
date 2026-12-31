@@ -1631,7 +1631,7 @@ metafile = true
 
 [[files]]
 file = "mods/tailoredtools.pw.toml"
-hash = "1be8a42acb34767138dcee823ac2af0716697012e532fad753468df254069c83"
+hash = "5df19e187becfe39e74a1ec3472d8691e710e4cb4b49d6f144d2de9569ce7acf"
 metafile = true
 
 [[files]]

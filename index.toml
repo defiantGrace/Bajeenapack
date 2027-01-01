@@ -646,7 +646,7 @@ metafile = true
 
 [[files]]
 file = "mods/dungeon-difficulty.pw.toml"
-hash = "45b45c961913a147ddd697da1f0e7674ab79b3489e7a253cdc5b04bc8e8fc711"
+hash = "03c3516918410182485b46d387e0fe0b13f996a7371ee0ca3b31464f9cbdb24c"
 metafile = true
 
 [[files]]

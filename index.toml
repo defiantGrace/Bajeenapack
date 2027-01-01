@@ -18,7 +18,7 @@ hash = "d44a28ad5ba29bd441c06aa30938bc6ccac38d844a7517a9c965c99b67657abd"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "a74abbef5c26a87abcfe98ce17a103f18d74045a0f3892954d2efb3b61954ec4"
+hash = "1afeee0bfb937080e2bde86d51a5e5e2b0753efd933faee27a3920ac6cfa863d"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"

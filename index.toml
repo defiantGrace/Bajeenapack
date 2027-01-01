@@ -5,6 +5,26 @@ file = "README.md"
 hash = "46380fc912dd25955f58a3e525a7c2ceb7b23fa127ba45a2d5ba488fcced8999"
 
 [[files]]
+file = "config/apotheosis/apotheosis.cfg"
+hash = "fda7fa89cf84747452a8fd52cee66ef5755f6127ba7dcc08ebddf42774101727"
+
+[[files]]
+file = "config/apotheosis/apothic_attributes.cfg"
+hash = "0ce3691bf114d731d9af982f809af2ca88c6cdb2173597f2d82513cdd5610a41"
+
+[[files]]
+file = "config/apotheosis/apothic_enchanting.cfg"
+hash = "d44a28ad5ba29bd441c06aa30938bc6ccac38d844a7517a9c965c99b67657abd"
+
+[[files]]
+file = "config/apotheosis/enchantments.cfg"
+hash = "a74abbef5c26a87abcfe98ce17a103f18d74045a0f3892954d2efb3b61954ec4"
+
+[[files]]
+file = "config/apotheosis/name_generation.cfg"
+hash = "1246fb06ae20908cf00d6ee118e16044fd0e2beba857636ef30e9d0a39d89d42"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
@@ -22,11 +42,6 @@ metafile = true
 [[files]]
 file = "mods/aeronautical-diesel.pw.toml"
 hash = "74fc84d43bbf9a9e7450a03439eccf35a08d442079543d3f29ac5264e62a91c3"
-metafile = true
-
-[[files]]
-file = "mods/alfinolib.pw.toml"
-hash = "e9863f95ed3cf645455980dcb770a6bef111170bda91e63fb17ccaa8cc98b242"
 metafile = true
 
 [[files]]
@@ -57,6 +72,26 @@ metafile = true
 [[files]]
 file = "mods/ancient-remnants.pw.toml"
 hash = "db0001882963da83b811339a87b4ec47ac6644be32a98d6e0a5c5dfa5af25c67"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "a19271cda854818e8d949b755be509927f4d73fbd2621283ec3f2014be7f63f0"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "8f5f05a72596ecc0dd11be483785c8a521e987dc2fe6d2fef212c2a382a0c779"
+metafile = true
+
+[[files]]
+file = "mods/apothic-enchanting.pw.toml"
+hash = "0d3ca07f510b7674932be8e109f394ab23aa4cd1aee04020ea0d509a0d1dd619"
+metafile = true
+
+[[files]]
+file = "mods/apothic-penchanting.pw.toml"
+hash = "defaca35394138b731080041362d9f147b72d8dac1474f6db94554e3637a3455"
 metafile = true
 
 [[files]]
@@ -177,6 +212,11 @@ metafile = true
 [[files]]
 file = "mods/book-of-dragons.pw.toml"
 hash = "a59a0521db7eaf5b8b019567f32a37338701235e470725dbf49d5376627d2577"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-inspector.pw.toml"
+hash = "25a6baa8176d65659366375b34dd4454d9c1b6c519a8f15826c720a120417e70"
 metafile = true
 
 [[files]]
@@ -605,6 +645,11 @@ hash = "c37fe9b4c1acb033ef504782f83b7d6f3df5eb0ca566130360cc2bfd8873cb87"
 metafile = true
 
 [[files]]
+file = "mods/dungeon-difficulty.pw.toml"
+hash = "45b45c961913a147ddd697da1f0e7674ab79b3489e7a253cdc5b04bc8e8fc711"
+metafile = true
+
+[[files]]
 file = "mods/dusty-decorations.pw.toml"
 hash = "3010f91945212a1a20f7db5bcc10ece9ab946e8bfa61daeb575138b582752bc4"
 metafile = true
@@ -701,7 +746,7 @@ metafile = true
 
 [[files]]
 file = "mods/epic-fight-weapons-compat.pw.toml"
-hash = "8541f971b48c7aab5e5fcf5ce59bf5c77eb5f90c8df6f522d782330ce6b5cd7a"
+hash = "3fe7eadb7db5ba61b3f7a9c1618d2eddde006baa8e803576c27babc5c8fefb16"
 metafile = true
 
 [[files]]
@@ -855,6 +900,11 @@ hash = "7fb1bf76d7d98fd9749fbfd9e42f192b2601df6cd3b3ef617288eb65d444c07c"
 metafile = true
 
 [[files]]
+file = "mods/hands-on-penchant-reforged.pw.toml"
+hash = "5815984c936b7c2692dd77c66a2a53fc9f4ae5bc8b8c617a947cb4fcbb800935"
+metafile = true
+
+[[files]]
 file = "mods/hands-on-vanilla.pw.toml"
 hash = "ee0045861a3d6238ab7a092e644ae1f79cdf26254e7cf18c901b9ac3bcf47270"
 metafile = true
@@ -892,11 +942,6 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
-metafile = true
-
-[[files]]
-file = "mods/immersive-enchanting.pw.toml"
-hash = "038bf1c9b4b909a87cccae7a6aa6900c0aebb01458f91e561e05185f742e8f26"
 metafile = true
 
 [[files]]
@@ -972,6 +1017,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
@@ -1140,8 +1190,18 @@ hash = "a429803b26cf13dfae4cd66112e75b54d6a8e9e1670cd11c0af2f1ebef6dbc17"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
+metafile = true
+
+[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "2f41a9e7ec737f03e34a668a435123bc0fe0e9007a334241678bb447895b1f43"
+metafile = true
+
+[[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
 metafile = true
 
 [[files]]
@@ -1266,7 +1326,12 @@ metafile = true
 
 [[files]]
 file = "mods/patchouli.pw.toml"
-hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
+hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
+metafile = true
+
+[[files]]
+file = "mods/penchant-reforged.pw.toml"
+hash = "0a953baa2e47120bf46c3acbfcf678092e973f6cb89e3ab568ac54a5ed397224"
 metafile = true
 
 [[files]]

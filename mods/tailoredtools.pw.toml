@@ -3,6 +3,6 @@ filename = "tailoredtools-0.1.18.jar"
 side = "both"
 
 [download]
-url = "https://github.com/hexagonelle/tailoredtools/raw/refs/heads/main/currentJar/tailoredtools-0.1.18.jar"
+url = "https://github.com/hexagonelle/tailoredtools/raw/refs/heads/main/currentJar/tailoredtools-0.1.20.jar"
 hash-format = "sha256"
 hash = "c652a9bf3fadfa8054855b148c426d0675bfa9d917e46a89af563aa2bd7de1f8"

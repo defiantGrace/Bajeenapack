@@ -1,0 +1,13 @@
+name = "Penchant Reforged"
+filename = "penchant-neoforge-1.21.1-1.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5b696371eff507bfe2e2fb630b9653969d200efc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10443910
+project-id = 1602528

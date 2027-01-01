@@ -1,0 +1,13 @@
+name = "Hands-On Penchant Reforged"
+filename = "handsonpenchant-neoforge-1.21.1-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0f5c47140fe917e345bab79a166241f85294c808"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10445304
+project-id = 1848680

@@ -1,0 +1,13 @@
+name = "Apothic Penchanting"
+filename = "apothicpenchanting-neoforge-1.21.1-1.1-fix1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bfb16659f488f0fd8f4cec97a1fc0cfdbdf2d511"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10449708
+project-id = 1861830

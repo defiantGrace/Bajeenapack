@@ -916,7 +916,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexerei.pw.toml"
-hash = "bd496127dfae8939188c1eb6d6e77930a2f89514308169abed5d27a7b3199ac2"
+hash = "f1a922e3b613e899e493d831077e37f343e76b714a92b14f14c5bcb5458bc20d"
 metafile = true
 
 [[files]]
@@ -1286,7 +1286,7 @@ metafile = true
 
 [[files]]
 file = "mods/offgrid.pw.toml"
-hash = "9d5aecb00de39ef98c7589d63b0fba999bf6e9ae84193c4b6b81ac9cc5e82db6"
+hash = "13cbbcbe06106f0c9af63e7c4ecc628c7296dbe32ed0f5839c7dcd7e3c495a93"
 metafile = true
 
 [[files]]

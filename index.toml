@@ -30,6 +30,11 @@ hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
 
 [[files]]
+file = "mods/advanced-weather.pw.toml"
+hash = "9649ec6e0a96dc908c6a8b79878d62dad6c53109cf71636aa31a9a7aa066dbc4"
+metafile = true
+
+[[files]]
 file = "mods/advancement-screenshot.pw.toml"
 hash = "ae4d9cacbff3ab43e46bb94e18f0de584e0d8dff1774b5b24501404e33bf38b7"
 metafile = true
